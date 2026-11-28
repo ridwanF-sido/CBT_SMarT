@@ -1873,7 +1873,7 @@
 
     /* ================= KONFIGURASI SUPABASE (WAJIB DIISI) ================= */
     const SUPABASE_CONFIG = {
-      URL: 'https://nbybptrowgzfkjwnjsad.supabase.co',
+      URL: 'https://phqggotickorxrjqwrtr.supabase.co',
       ANON_KEY: 'sb_publishable_L6DQUe3jJY1w60zfjajfdQ_yPAN2rR7',
       BUCKET: 'cbt-assets'
     };
@@ -2499,11 +2499,11 @@
           </div>
           <div class="form-group">
             <label>Username Login *</label>
-            <input type="hidden" id="mdlTchUser" class="form-control" value="${escapeHtml(t.Username || '')}" required>
+            <input type="text" id="mdlTchUser" class="form-control" value="${escapeHtml(t.Username || '')}" required>
           </div>
           <div class="form-group">
             <label>Password ${teacherId ? '(Kosongkan jika tidak diubah)' : '*'}</label>
-            <input type="hidden" id="mdlTchPass" class="form-control" placeholder="${teacherId ? 'Biarkan kosong jika tetap' : 'Masukkan password'}">
+            <input type="password" id="mdlTchPass" class="form-control" placeholder="${teacherId ? 'Biarkan kosong jika tetap' : 'Masukkan password'}">
           </div>
           <div class="form-group">
             <label>Nomor HP / WhatsApp</label>
